@@ -70,8 +70,7 @@ public class ApplicationAnnotationValidator {
 
   public void validate(Element element)
     throws ProcessorException {
-    if (element instanceof TypeElement) {
-      TypeElement typeElement = (TypeElement) element;
+    if (element instanceof TypeElement typeElement) {
       // annotated element has to be a interface
       if (!typeElement.getKind()
                       .isInterface()) {

@@ -65,8 +65,7 @@ public class DebugAnnotationValidator {
       throw new ProcessorException("There should be at least only one interface, that is annotated with @Debug");
     }
     for (Element element : elementsWithDebugAnnotation) {
-      if (element instanceof TypeElement) {
-        TypeElement typeElement = (TypeElement) element;
+      if (element instanceof TypeElement typeElement) {
         // @Debug can only be used on a interface
         if (!typeElement.getKind()
                         .isInterface()) {
