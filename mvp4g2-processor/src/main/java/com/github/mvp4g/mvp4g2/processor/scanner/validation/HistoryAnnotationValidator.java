@@ -54,7 +54,8 @@ public class HistoryAnnotationValidator {
   public void validate(Element element)
     throws ProcessorException {
     // TODO history validation
-    if (element instanceof TypeElement typeElement) {
+    if (element instanceof TypeElement) {
+      TypeElement typeElement = (TypeElement) element;
       // check, that the presenter annotion is only used with classes
       if (!typeElement.getKind()
                       .isClass()) {

@@ -54,7 +54,8 @@ public class HandlerAnnotationValidator {
 
   public void validate(Element element)
     throws ProcessorException {
-    if (element instanceof TypeElement typeElement) {
+    if (element instanceof TypeElement) {
+      TypeElement typeElement = (TypeElement) element;
       // check, that the presenter annotion is only used with classes
       if (!typeElement.getKind()
                       .isClass()) {

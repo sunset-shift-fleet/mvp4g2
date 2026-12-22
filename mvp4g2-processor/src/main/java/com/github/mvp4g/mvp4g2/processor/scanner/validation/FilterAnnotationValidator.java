@@ -71,7 +71,8 @@ public class FilterAnnotationValidator {
     }
     // annotated element has to be a interface
     for (Element element : elementsWithFilterAnnotation) {
-      if (element instanceof TypeElement typeElement) {
+      if (element instanceof TypeElement) {
+        TypeElement typeElement = (TypeElement) element;
         if (!typeElement.getKind()
                         .isInterface()) {
           throw new ProcessorException("Mvp4g2Processor: @Filter can only be used with an interface");

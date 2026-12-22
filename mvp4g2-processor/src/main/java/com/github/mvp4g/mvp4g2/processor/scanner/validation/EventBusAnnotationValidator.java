@@ -76,7 +76,8 @@ public class EventBusAnnotationValidator {
     // get elements annotated with EventBus annotation
     Set<? extends Element> elementsWithEventBusAnnotation = this.roundEnvironment.getElementsAnnotatedWith(EventBus.class);
     // annotated element has to be a interface
-    if (element instanceof TypeElement typeElement) {
+    if (element instanceof TypeElement) {
+      TypeElement typeElement = (TypeElement) element;
       // Eventbus must be an interface!
       if (!typeElement.getKind()
                       .isInterface()) {
